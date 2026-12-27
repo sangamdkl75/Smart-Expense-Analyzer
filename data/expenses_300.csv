@@ -1,0 +1,301 @@
+transaction_id,date,category,amount_npr,description
+1,2026-01-01,Transport,387,Taxi
+2,2026-01-01,Transport,73,Taxi
+3,2026-01-01,Rent,10476,Monthly rent
+4,2026-01-01,Entertainment,1490,Cafe outing
+5,2026-01-02,Transport,207,Fuel
+6,2026-01-02,Food,620,Breakfast
+7,2026-01-03,Food,709,Breakfast
+8,2026-01-03,Entertainment,668,Movie
+9,2026-01-03,Transport,500,Taxi
+10,2026-01-04,Transport,499,Fuel
+11,2026-01-04,Food,199,Groceries
+12,2026-01-05,Food,742,Lunch
+13,2026-01-05,Transport,168,Ride fare
+14,2026-01-06,Bills,1288,Water
+15,2026-01-06,Entertainment,1823,Games
+16,2026-01-06,Health,1182,Medicine
+17,2026-01-07,Food,338,Snacks
+18,2026-01-07,Food,294,Snacks
+19,2026-01-07,Entertainment,746,Cafe outing
+20,2026-01-07,Transport,468,Ride fare
+21,2026-01-07,Food,403,Lunch
+22,2026-01-08,Health,685,Pharmacy
+23,2026-01-08,Food,242,Breakfast
+24,2026-01-08,Shopping,1534,Shoes
+25,2026-01-08,Food,680,Breakfast
+26,2026-01-08,Food,165,Dinner
+27,2026-01-09,Food,388,Snacks
+28,2026-01-09,Food,242,Lunch
+29,2026-01-09,Entertainment,1782,Event ticket
+30,2026-01-09,Health,2156,Medicine
+31,2026-01-10,Entertainment,1686,Games
+32,2026-01-10,Food,545,Lunch
+33,2026-01-10,Bills,2156,Electricity
+34,2026-01-11,Food,233,Dinner
+35,2026-01-11,Bills,2914,Water
+36,2026-01-12,Food,391,Lunch
+37,2026-01-12,Food,463,Lunch
+38,2026-01-12,Food,265,Snacks
+39,2026-01-12,Food,452,Snacks
+40,2026-01-12,Shopping,4864,Shoes
+41,2026-01-13,Food,447,Breakfast
+42,2026-01-13,Health,2214,Medicine
+43,2026-01-13,Food,371,Groceries
+44,2026-01-14,Shopping,1942,Household item
+45,2026-01-14,Transport,390,Ride fare
+46,2026-01-14,Food,773,Snacks
+47,2026-01-14,Transport,258,Fuel
+48,2026-01-15,Entertainment,440,Cafe outing
+49,2026-01-15,Entertainment,1328,Cafe outing
+50,2026-01-15,Entertainment,1303,Event ticket
+51,2026-01-15,Food,703,Dinner
+52,2026-01-16,Entertainment,1262,Event ticket
+53,2026-01-16,Bills,2754,Water
+54,2026-01-16,Shopping,3162,Clothes
+55,2026-01-17,Shopping,2065,Clothes
+56,2026-01-17,Food,208,Dinner
+57,2026-01-17,Food,343,Dinner
+58,2026-01-18,Health,3000,Pharmacy
+59,2026-01-18,Food,318,Snacks
+60,2026-01-18,Entertainment,660,Cafe outing
+61,2026-01-18,Transport,177,Bus
+62,2026-01-19,Transport,185,Bus
+63,2026-01-19,Food,655,Breakfast
+64,2026-01-19,Food,667,Lunch
+65,2026-01-19,Health,1364,Checkup
+66,2026-01-20,Health,606,Medicine
+67,2026-01-20,Transport,272,Fuel
+68,2026-01-20,Bills,1484,Mobile recharge
+69,2026-01-20,Transport,323,Bus
+70,2026-01-21,Health,2210,Medicine
+71,2026-01-21,Transport,269,Taxi
+72,2026-01-21,Food,653,Breakfast
+73,2026-01-22,Food,333,Dinner
+74,2026-01-22,Food,667,Dinner
+75,2026-01-22,Food,432,Breakfast
+76,2026-01-22,Food,421,Lunch
+77,2026-01-23,Food,451,Lunch
+78,2026-01-23,Transport,196,Taxi
+79,2026-01-24,Food,597,Breakfast
+80,2026-01-24,Food,684,Snacks
+81,2026-01-24,Transport,326,Bus
+82,2026-01-24,Shopping,3829,Shoes
+83,2026-01-24,Food,552,Snacks
+84,2026-01-25,Shopping,754,Clothes
+85,2026-01-25,Health,2340,Checkup
+86,2026-01-25,Food,263,Groceries
+87,2026-01-25,Transport,267,Taxi
+88,2026-01-26,Health,2505,Checkup
+89,2026-01-26,Transport,406,Ride fare
+90,2026-01-26,Transport,465,Taxi
+91,2026-01-27,Shopping,1209,Shoes
+92,2026-01-27,Food,132,Dinner
+93,2026-01-27,Transport,265,Ride fare
+94,2026-01-27,Shopping,666,Household item
+95,2026-01-27,Transport,434,Taxi
+96,2026-01-28,Food,338,Breakfast
+97,2026-01-29,Transport,233,Taxi
+98,2026-01-29,Food,209,Snacks
+99,2026-01-29,Food,132,Dinner
+100,2026-01-30,Food,652,Lunch
+101,2026-01-30,Food,342,Lunch
+102,2026-01-31,Food,683,Lunch
+103,2026-02-01,Rent,13800,Monthly rent
+104,2026-02-01,Transport,249,Fuel
+105,2026-02-01,Food,369,Snacks
+106,2026-02-01,Transport,141,Fuel
+107,2026-02-02,Health,1148,Checkup
+108,2026-02-02,Food,268,Groceries
+109,2026-02-02,Entertainment,584,Games
+110,2026-02-03,Entertainment,844,Games
+111,2026-02-03,Entertainment,1424,Movie
+112,2026-02-04,Shopping,4051,Shoes
+113,2026-02-04,Entertainment,1782,Event ticket
+114,2026-02-04,Food,194,Groceries
+115,2026-02-04,Entertainment,1159,Games
+116,2026-02-04,Shopping,710,Shoes
+117,2026-02-05,Transport,460,Ride fare
+118,2026-02-05,Food,532,Lunch
+119,2026-02-05,Food,457,Breakfast
+120,2026-02-06,Transport,453,Bus
+121,2026-02-06,Transport,75,Fuel
+122,2026-02-06,Bills,2694,Electricity
+123,2026-02-06,Entertainment,1398,Event ticket
+124,2026-02-06,Bills,1295,Water
+125,2026-02-07,Entertainment,1427,Cafe outing
+126,2026-02-07,Shopping,3406,Shoes
+127,2026-02-08,Shopping,4306,Household item
+128,2026-02-08,Transport,189,Ride fare
+129,2026-02-08,Shopping,1062,Household item
+130,2026-02-08,Transport,125,Bus
+131,2026-02-08,Food,584,Groceries
+132,2026-02-09,Food,167,Lunch
+133,2026-02-09,Food,259,Lunch
+134,2026-02-09,Shopping,2763,Household item
+135,2026-02-09,Food,755,Snacks
+136,2026-02-09,Transport,434,Taxi
+137,2026-02-09,Food,152,Breakfast
+138,2026-02-09,Food,564,Dinner
+139,2026-02-10,Transport,470,Taxi
+140,2026-02-10,Transport,435,Ride fare
+141,2026-02-10,Health,2529,Pharmacy
+142,2026-02-10,Transport,157,Ride fare
+143,2026-02-11,Transport,158,Ride fare
+144,2026-02-11,Entertainment,1330,Event ticket
+145,2026-02-11,Transport,439,Ride fare
+146,2026-02-11,Transport,213,Bus
+147,2026-02-11,Entertainment,1980,Cafe outing
+148,2026-02-11,Food,174,Breakfast
+149,2026-02-11,Transport,192,Bus
+150,2026-02-12,Food,324,Lunch
+151,2026-02-12,Bills,2882,Water
+152,2026-02-12,Transport,378,Ride fare
+153,2026-02-12,Entertainment,1036,Games
+154,2026-02-13,Food,710,Groceries
+155,2026-02-13,Food,234,Dinner
+156,2026-02-14,Transport,85,Fuel
+157,2026-02-14,Food,520,Groceries
+158,2026-02-14,Food,669,Groceries
+159,2026-02-14,Entertainment,1620,Event ticket
+160,2026-02-14,Transport,372,Taxi
+161,2026-02-14,Bills,2358,Water
+162,2026-02-15,Food,355,Breakfast
+163,2026-02-15,Entertainment,1630,Event ticket
+164,2026-02-15,Transport,276,Taxi
+165,2026-02-15,Health,1595,Medicine
+166,2026-02-15,Health,2632,Checkup
+167,2026-02-15,Health,1417,Pharmacy
+168,2026-02-16,Food,592,Lunch
+169,2026-02-16,Food,119,Breakfast
+170,2026-02-17,Food,562,Breakfast
+171,2026-02-17,Food,721,Groceries
+172,2026-02-18,Transport,476,Bus
+173,2026-02-18,Transport,432,Taxi
+174,2026-02-19,Food,296,Breakfast
+175,2026-02-19,Transport,338,Bus
+176,2026-02-20,Transport,485,Bus
+177,2026-02-20,Health,2641,Pharmacy
+178,2026-02-20,Transport,467,Ride fare
+179,2026-02-20,Food,676,Breakfast
+180,2026-02-22,Entertainment,1020,Movie
+181,2026-02-22,Entertainment,414,Cafe outing
+182,2026-02-23,Entertainment,797,Games
+183,2026-02-23,Bills,2510,Mobile recharge
+184,2026-02-24,Entertainment,860,Games
+185,2026-02-25,Food,756,Dinner
+186,2026-02-25,Transport,475,Ride fare
+187,2026-02-25,Transport,336,Ride fare
+188,2026-02-26,Food,663,Breakfast
+189,2026-02-26,Entertainment,1239,Games
+190,2026-02-26,Food,144,Groceries
+191,2026-02-26,Transport,392,Taxi
+192,2026-02-27,Shopping,2698,Shoes
+193,2026-02-27,Food,414,Lunch
+194,2026-02-27,Transport,91,Ride fare
+195,2026-02-27,Entertainment,1188,Event ticket
+196,2026-02-27,Food,656,Dinner
+197,2026-02-27,Entertainment,491,Movie
+198,2026-02-28,Transport,69,Ride fare
+199,2026-03-01,Rent,10247,Monthly rent
+200,2026-03-01,Food,674,Lunch
+201,2026-03-02,Transport,477,Fuel
+202,2026-03-02,Food,789,Breakfast
+203,2026-03-03,Health,841,Medicine
+204,2026-03-03,Transport,195,Fuel
+205,2026-03-03,Bills,881,Water
+206,2026-03-04,Food,800,Dinner
+207,2026-03-04,Food,237,Dinner
+208,2026-03-04,Food,487,Breakfast
+209,2026-03-04,Shopping,2285,Shoes
+210,2026-03-05,Transport,411,Taxi
+211,2026-03-06,Transport,480,Ride fare
+212,2026-03-06,Entertainment,836,Movie
+213,2026-03-07,Transport,180,Bus
+214,2026-03-07,Health,1283,Pharmacy
+215,2026-03-07,Shopping,1122,Household item
+216,2026-03-08,Transport,391,Bus
+217,2026-03-08,Health,1283,Pharmacy
+218,2026-03-08,Transport,190,Ride fare
+219,2026-03-08,Food,107,Breakfast
+220,2026-03-08,Entertainment,1371,Event ticket
+221,2026-03-08,Food,267,Groceries
+222,2026-03-09,Transport,442,Ride fare
+223,2026-03-09,Bills,1386,Mobile recharge
+224,2026-03-09,Food,799,Breakfast
+225,2026-03-09,Food,666,Breakfast
+226,2026-03-09,Shopping,3521,Clothes
+227,2026-03-10,Bills,1978,Electricity
+228,2026-03-10,Food,508,Dinner
+229,2026-03-10,Transport,333,Taxi
+230,2026-03-10,Transport,165,Taxi
+231,2026-03-10,Food,743,Snacks
+232,2026-03-10,Health,2059,Medicine
+233,2026-03-11,Transport,389,Bus
+234,2026-03-11,Food,158,Breakfast
+235,2026-03-11,Shopping,603,Shoes
+236,2026-03-12,Bills,1529,Electricity
+237,2026-03-12,Shopping,1064,Household item
+238,2026-03-13,Entertainment,757,Event ticket
+239,2026-03-13,Transport,294,Bus
+240,2026-03-14,Food,674,Breakfast
+241,2026-03-14,Food,132,Breakfast
+242,2026-03-14,Food,383,Breakfast
+243,2026-03-14,Transport,217,Ride fare
+244,2026-03-14,Food,710,Breakfast
+245,2026-03-14,Transport,50,Taxi
+246,2026-03-14,Entertainment,390,Cafe outing
+247,2026-03-15,Transport,262,Bus
+248,2026-03-15,Transport,131,Ride fare
+249,2026-03-16,Food,614,Snacks
+250,2026-03-16,Food,505,Groceries
+251,2026-03-16,Food,193,Breakfast
+252,2026-03-16,Food,319,Snacks
+253,2026-03-16,Transport,456,Taxi
+254,2026-03-16,Food,662,Lunch
+255,2026-03-17,Transport,109,Ride fare
+256,2026-03-17,Food,423,Dinner
+257,2026-03-17,Transport,336,Fuel
+258,2026-03-17,Food,723,Lunch
+259,2026-03-18,Food,651,Dinner
+260,2026-03-18,Transport,125,Ride fare
+261,2026-03-18,Bills,2767,Water
+262,2026-03-19,Food,538,Snacks
+263,2026-03-19,Entertainment,1551,Event ticket
+264,2026-03-20,Food,140,Snacks
+265,2026-03-20,Transport,385,Fuel
+266,2026-03-20,Shopping,1438,Clothes
+267,2026-03-21,Food,658,Groceries
+268,2026-03-21,Food,370,Snacks
+269,2026-03-21,Food,275,Snacks
+270,2026-03-21,Health,419,Medicine
+271,2026-03-21,Food,160,Lunch
+272,2026-03-22,Shopping,3574,Shoes
+273,2026-03-22,Shopping,3604,Shoes
+274,2026-03-22,Health,1010,Checkup
+275,2026-03-22,Transport,458,Ride fare
+276,2026-03-23,Transport,246,Ride fare
+277,2026-03-24,Transport,139,Fuel
+278,2026-03-24,Entertainment,1888,Games
+279,2026-03-24,Food,658,Breakfast
+280,2026-03-24,Transport,129,Taxi
+281,2026-03-24,Food,217,Snacks
+282,2026-03-25,Shopping,2970,Household item
+283,2026-03-25,Entertainment,1220,Event ticket
+284,2026-03-25,Food,228,Lunch
+285,2026-03-25,Shopping,4460,Shoes
+286,2026-03-26,Transport,210,Ride fare
+287,2026-03-26,Food,769,Snacks
+288,2026-03-26,Shopping,1491,Household item
+289,2026-03-27,Entertainment,202,Event ticket
+290,2026-03-27,Shopping,2489,Clothes
+291,2026-03-27,Entertainment,1207,Movie
+292,2026-03-27,Transport,324,Fuel
+293,2026-03-27,Entertainment,751,Movie
+294,2026-03-28,Food,340,Groceries
+295,2026-03-29,Shopping,4266,Household item
+296,2026-03-29,Transport,203,Fuel
+297,2026-03-29,Food,422,Lunch
+298,2026-03-30,Food,100,Snacks
+299,2026-03-31,Transport,406,Bus
+300,2026-03-31,Shopping,2712,Household item
